@@ -1,0 +1,29 @@
+{
+  "name": "tp-arquitectura-web",
+  "version": "1.0.0",
+  "description": "En la web se podrán ver las últimas novedades y actividades planificadas, las clases que se dictan con sus horarios y, en las clases que lo requieran, se permitirá al socio reservar lugar para la misma.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gonzalojvarisco/tp-arquitectura-web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gonzalojvarisco/tp-arquitectura-web/issues"
+  },
+  "homepage": "https://github.com/gonzalojvarisco/tp-arquitectura-web#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "joi": "^18.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
