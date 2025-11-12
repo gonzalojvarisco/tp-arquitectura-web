@@ -10,7 +10,7 @@ export const classSchema = Joi.object({
     .pattern(/^\d{2}:\d{2}\s*-\s*\d{2}:\d{2}$/)
     .required(),
   capacity: Joi.number().integer().min(0).required(),
-  room: Joi.string().trim().max(10).required(),
+  idSpace: Joi.string().trim().max(10).required(),
   availableSpots: Joi.number().integer().min(0).required()
 }).custom((value, helpers) => {
   if (value.availableSpots > value.capacity) {
@@ -21,6 +21,6 @@ export const classSchema = Joi.object({
 
 // Para updates parciales (PATCH/PUT)
 export const classUpdateSchema = classSchema.fork(
-  ["name","shift","day","time","capacity","room","availableSpots"],
+  ["name","shift","day","time","capacity","idSpace","availableSpots"],
   s => s.optional()
 ).min(1);
